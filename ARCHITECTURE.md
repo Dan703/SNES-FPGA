@@ -1,6 +1,6 @@
 # SNES on FPGA: Architecture
 
-A Super Nintendo on the RealDigital Urbana board (Spartan-7 XC7S50). This document covers the whole system, with most of the detail on the **S-CPU** (`scpu.sv`), which we translated by hand from VHDL into SystemVerilog.
+A Super Nintendo on the RealDigital Urbana board (Spartan-7 XC7S50). This document covers the whole system, with most of the detail on the **S-CPU** (`scpu.sv`).
 
 ## Contents
 
