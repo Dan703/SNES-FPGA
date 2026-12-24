@@ -2,7 +2,7 @@
 
 A Super Nintendo on the RealDigital Urbana board (Spartan-7 XC7S50), built as a two-person final project for ECE 385 at UIUC and presented at the course's final project showcase.
 
-It builds on the [MiSTer SNES core](https://github.com/MiSTer-devel/SNES_MiSTer), with a hand-translated SystemVerilog S-CPU and a memory system for this board.
+It builds on the [MiSTer SNES core](https://github.com/MiSTer-devel/SNES_MiSTer), with a hand-written and marginally improved SystemVerilog S-CPU, alongside a cutom memory system for this board.
 
 <!-- TODO: add a photo or GIF of a game running -->
 
@@ -15,18 +15,10 @@ It builds on the [MiSTer SNES core](https://github.com/MiSTer-devel/SNES_MiSTer)
 
 See [ARCHITECTURE.md](ARCHITECTURE.md) for the full design.
 
-## Build
-
-- Tools: Vivado <!-- TODO: version -->
-- TODO: IP settings (clock wizards, MIG, HDMI TX, AXI Quad SPI, block RAMs)
-- TODO: how to build and flash the combined ROM image at the offsets in `game_table`
-
-No game ROMs are included. Supply your own legally obtained dumps.
-
 ## Team
 
-- **Daniel Farahmand:** SystemVerilog S-CPU <!-- TODO: add your other work -->
-- **TODO partner name:** DDR3 ROM path <!-- TODO: add their other work -->
+- **Daniel Farahmand:** S-CPU, SPI Flash Reader, PPU Submodule Rewriting (Intel Altera), Game Selection, Line-Buffer, Audio DAC, Top-Level Organization <!-- TODO: add your other work -->
+- **Ryan Xia:** DDR3 ROM path and Boot Loader, CPU Implementation and Wrapping, Top-Level Organization <!-- TODO: add their other work -->
 
 ## Credits and license
 
