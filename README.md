@@ -4,7 +4,7 @@ A Super Nintendo on the RealDigital Urbana board (Spartan-7 XC7S50), built as a 
 
 It builds on the [MiSTer SNES core](https://github.com/MiSTer-devel/SNES_MiSTer), with a hand-written and marginally improved SystemVerilog S-CPU, alongside a cutom memory system for this board.
 
-![](ECE_385_showcase/ShowcasePhoto-#4.png)
+![ECE 385 Showcase Project](ECE_385_showcase/ShowcasePhoto-%234.png)
 
 ## Highlights
 
