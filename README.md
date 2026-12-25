@@ -6,6 +6,9 @@ It builds on the [MiSTer SNES core](https://github.com/MiSTer-devel/SNES_MiSTer)
 
 ![ECE 385 Showcase Project](ECE_385_showcase/ShowcasePhoto-%234.png)
 
+![](ECE_385_showcase/ShowcasePhoto-%233.png)
+
+
 ## Highlights
 
 - **S-CPU in SystemVerilog:** bus timing, DMA and HDMA engines, interrupts, math unit and joypad logic, translated by hand from MiSTer's VHDL, with fuller reset coverage
